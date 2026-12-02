@@ -8,7 +8,7 @@ Miércoles 2 de diciembre de 2026
 - CÉSAR ELISEO RAMÍREZ ROMERO RR261314
 - CRYSTEL DANIELA TINO ANAYA TA261223
 
-El vídeo de defensa final se encuentra en [appReact](./appReact/Defensa_Final_ProTalento.mp4).
+El vídeo de defensa final se encuentra en [aquí](https://udbedu-my.sharepoint.com/:v:/g/personal/cm250419_alumno_udb_edu_sv/IQAjmmS9-ppNQKQFdha7XyA0AQ6-n-QIhH2S8k7q0pvJXvs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=z3dxge).
 
 Domingo 22 de noviembre 2026
 # Entrega Final Proyecto Web Completo
